@@ -1,0 +1,252 @@
+body {
+  margin: 0;
+  font-family: 'Cairo', 'Poppins', sans-serif;
+  background-color: #f8e7d3;
+  color: #333;
+}
+
+/* الهيدر */
+header {
+  background: url('https://images.pexels.com/photos/262978/pexels-photo-262978.jpeg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+nav h1 {
+  font-size: 24px;
+  color: #ffffff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.banner h2 {
+  font-size: 36px;
+  margin: 20px 0;
+}
+
+.banner p {
+  font-size: 18px;
+}
+
+.banner button {
+  background-color: #8a3a2c;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+/* الأقسام */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.menu-items .item {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.menu-items img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.testimonials blockquote {
+  font-style: italic;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.contact .whatsapp-btn {
+  display: inline-block;
+  background-color: #25D366;
+  color: #fff;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+footer {
+  background-color: #8a3a2c;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .banner h2 {
+    font-size: 24px;
+  }
+
+  .banner p {
+    font-size: 16px;
+  }
+
+  .banner button {
+    width: 100%;
+    max-width: 250px;
+    margin-top: 15px;
+  }
+
+  section {
+    padding: 40px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner h2 {
+    font-size: 20px;
+  }
+
+  .banner p {
+    font-size: 14px;
+  }
+
+  nav h1 {
+    font-size: 20px;
+  }
+
+  .menu-items {
+    grid-template-columns: 1fr;
+  }
+
+  .contact .whatsapp-btn {
+    width: 100%;
+    max-width: 250px;
+  }
+}
+/* الأزرار */
+.banner button,
+.contact .whatsapp-btn {
+  background-color: #8a3a2c;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease; /* انتقال ناعم */
+}
+
+/* تأثير عند المرور */
+.banner button:hover,
+.contact .whatsapp-btn:hover {
+  background-color: #a64b3b; /* لون أفتح */
+  transform: scale(1.05);   /* تكبير بسيط */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* ظل */
+}
+
+/* عناصر قائمة الطعام */
+.menu-items .item {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* تأثير عند المرور على عنصر القائمة */
+.menu-items .item:hover {
+  transform: translateY(-5px); /* يرتفع قليلاً */
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+/* الأزرار */
+.banner button,
+.contact .whatsapp-btn {
+  background-color: #8a3a2c;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* الأزرار عند المرور */
+.banner button:hover,
+.contact .whatsapp-btn:hover {
+  background-color: #a64b3b;
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* القائمة (Navigation Menu) */
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: #f8e7d3; /* لون بيج عند المرور */
+  border-bottom: 2px solid #f8e7d3;
+  padding-bottom: 3px;
+}
+
+/* عناصر قائمة الطعام */
+.menu-items .item {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.menu-items .item:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* شريط التواصل */
+.contact {
+  background-color: #fff;
+  border-top: 3px solid #8a3a2c;
+  transition: background-color 0.3s ease;
+}
+
+.contact:hover {
+  background-color: #fdf3e7; /* خلفية أفتح عند المرور */
+}

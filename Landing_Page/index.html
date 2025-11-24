@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Al Nakhil Restaurant – مطعم النخيل</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- القسم 1: الهيدر + بانر -->
+  <header class="hero">
+    <nav>
+      <h1>مطعم النخيل</h1>
+      <ul>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#menu">القائمة</a></li>
+        <li><a href="#testimonials">آراء العملاء</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+    <div class="banner">
+      <h2>مطعم النخيل — طعم أصيل… تجربة لا تُنسى</h2>
+      <p>أشهى المأكولات الشرقية والغربية — اطلب الآن بخطوة بسيطة</p>
+      <button onclick="orderNow()">اطلب الآن</button>
+    </div>
+  </header>
+
+  <!-- القسم 2: من نحن -->
+  <section id="about" class="about">
+    <h2>من نحن</h2>
+    <p>مطعم النخيل يقدم تجربة مميزة مزيج بين الطعم الأصيل والجودة العالية. جميع الأطباق تُحضَّر باستخدام أفضل المكونات وبطريقة احترافية.</p>
+  </section>
+
+  <!-- القسم 3: قائمة الطعام -->
+  <section id="menu" class="menu">
+    <h2>قائمة الطعام</h2>
+    <div class="menu-items">
+      <div class="item">
+        <img src="https://images.pexels.com/photos/410648/pexels-photo-410648.jpeg" alt="Chicken Grilled">
+        <h3>Chicken Grilled</h3>
+        <p>دجاج مشوي متبل بأفضل البهارات.</p>
+        <span>$12</span>
+      </div>
+      <div class="item">
+        <img src="https://images.pexels.com/photos/675951/pexels-photo-675951.jpeg" alt="Beef Steak">
+        <h3>Beef Steak</h3>
+        <p>ستيك لحم طازج مع صوص خاص.</p>
+        <span>$18</span>
+      </div>
+      <div class="item">
+        <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg" alt="Shawarma">
+        <h3>Special Shawarma</h3>
+        <p>شاورما مميزة بنكهات شرقية.</p>
+        <span>$10</span>
+      </div>
+      <div class="item">
+        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg" alt="Pasta Alfredo">
+        <h3>Pasta Alfredo</h3>
+        <p>باستا كريمية مع جبنة بارميزان.</p>
+        <span>$14</span>
+      </div>
+      <div class="item">
+        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg" alt="Fresh Salad">
+        <h3>Fresh Salad</h3>
+        <p>سلطة طازجة مليئة بالخضار.</p>
+        <span>$8</span>
+      </div>
+      <div class="item">
+        <img src="https://images.pexels.com/photos/3026808/pexels-photo-3026808.jpeg" alt="Desserts">
+        <h3>Desserts</h3>
+        <p>حلويات متنوعة بطعم رائع.</p>
+        <span>$6</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- القسم 4: آراء العملاء -->
+  <section id="testimonials" class="testimonials">
+    <h2>آراء العملاء</h2>
+    <blockquote>
+      “أفضل مطعم جربته في المدينة. الأكل فوق الممتاز.” — أحمد
+    </blockquote>
+    <blockquote>
+      “سريع، نظيف، والطعم رهيب.” — سارة
+    </blockquote>
+  </section>
+
+  <!-- القسم 5: تواصل -->
+  <section id="contact" class="contact">
+    <h2>تواصل معنا</h2>
+    <p>العنوان: شارع النخيل، المدينة</p>
+    <p>الهاتف: 0100-123-4567</p>
+    <a href="https://wa.me/201001234567" class="whatsapp-btn">تواصل عبر واتساب</a>
+    <div class="map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Al Nakhil Restaurant</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
